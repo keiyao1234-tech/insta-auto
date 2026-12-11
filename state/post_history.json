@@ -1847,6 +1847,17 @@
       "time_bucket": "07-10",
       "posted_at": "2026-12-10T00:24:26Z",
       "metrics_harvested": true
+    },
+    {
+      "asset": "assets/stories/IMG_1260.JPG",
+      "hash": "b860f4819efce5d83d4929073744fa7fb48dd02338a8baf3bb074c4f5b62ad1b",
+      "channel": "story",
+      "media_id": "18353645620255030",
+      "container_id": "17936403990425604",
+      "hashtag_set": null,
+      "time_bucket": "10-13",
+      "posted_at": "2026-12-11T02:56:34Z",
+      "metrics_harvested": false
     }
   ]
 }
