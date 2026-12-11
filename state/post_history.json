@@ -1846,7 +1846,7 @@
       "hashtag_set": null,
       "time_bucket": "07-10",
       "posted_at": "2026-12-10T00:24:26Z",
-      "metrics_harvested": false
+      "metrics_harvested": true
     }
   ]
 }
