@@ -1912,7 +1912,7 @@
       "hashtag_set": null,
       "time_bucket": "13-17",
       "posted_at": "2026-12-16T04:34:45Z",
-      "metrics_harvested": false
+      "metrics_harvested": true
     }
   ]
 }
