@@ -1945,7 +1945,7 @@
       "hashtag_set": null,
       "time_bucket": "20-23",
       "posted_at": "2026-12-18T15:58:25Z",
-      "metrics_harvested": false
+      "metrics_harvested": true
     }
   ]
 }
