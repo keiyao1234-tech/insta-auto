@@ -1957,6 +1957,17 @@
       "time_bucket": "20-23",
       "posted_at": "2026-12-19T15:14:26Z",
       "metrics_harvested": true
+    },
+    {
+      "asset": "assets/stories/IMG_0911.JPG",
+      "hash": "3e410e51ccb51568fe8c52630007fc676b117a8f67105bc1971c16de30d17c49",
+      "channel": "story",
+      "media_id": "17995191261109623",
+      "container_id": "17937841161425604",
+      "hashtag_set": null,
+      "time_bucket": "20-23",
+      "posted_at": "2026-12-20T15:28:05Z",
+      "metrics_harvested": false
     }
   ]
 }
