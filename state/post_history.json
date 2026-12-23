@@ -1990,6 +1990,17 @@
       "time_bucket": "20-23",
       "posted_at": "2026-12-22T17:17:22Z",
       "metrics_harvested": true
+    },
+    {
+      "asset": "assets/stories/IMG_1285.JPG",
+      "hash": "a5c14306b34668e78ff84fb4ebb2560606c6f89a6c973019db800b4e8fdb4b66",
+      "channel": "story",
+      "media_id": "17873888502659814",
+      "container_id": "17938254573425604",
+      "hashtag_set": null,
+      "time_bucket": "20-23",
+      "posted_at": "2026-12-23T16:55:37Z",
+      "metrics_harvested": false
     }
   ]
 }
